@@ -1,14 +1,28 @@
-# CSCE 331 PROJECT1
+# TAMU-CSCE-331 Foundations of Software Engineering Project 1 Portfolio Website
 
-## OVERVIEW
+
+## Description
+Portfolio website for Project 1 of CSCE 331
 
 This is my Project 1 Portfolio Website for CSCE 331. This website was created with HTML, CSS, and Javascript and is hosted on people.tamu.edu through Texas A&M University.
 
 This is the link to the deployed [website](https://people.tamu.edu/~tali_go56/).
 
 
-## EXTERNAL LINKS
+### Technology Requirements
+- VSCode or IDE of choice (VSCode recommended)
+- Live Server VSCode Extension
 
+Runs with the Live Server Extension
+
+## Tech Stack
+- HTML
+- CSS
+- JavaScript
+- Claude
+- Procreate
+
+## External Links
 The following links were incorporated into my website:
 
 - My other portfolio website: https://taligonzalez.com
@@ -28,23 +42,23 @@ The following links were incorporated into my website:
     - This links to the Webtoon site where all of my favorite comics are
 
 
-## PEER REVIEW FEEDBACK
+## Peer Review Feedback
 
-Feedback Round 1:
+Anonymized Feedback Round 1:
 
-### Asher Blevins
+### AB
 - Adjust the spacing in the Qualifications page
     - I fixed the uneven spacing
 - Adjust the image in the Landing Page for different screen sizes
     - I removed the image and replaced it with a different header image
 
-### Rigo Chitin
+### RC
 - Change the gradients for the tab sections in the Qualifications page
     - The gradients are part of the style choices so I didn't implement this critique
 - Adjust the image in the Landing Page for different screen sizes
     - I removed the image and replaced it with a different header image
 
-### Christopher Jermia
+### CJ
 - Create a separate link for the landing page instead of making it the logo
     - I changed the link from a logo to the text "Home"
 - Add more content
@@ -53,7 +67,7 @@ Feedback Round 1:
     - I added my content on the Sandbox page
 
 
-## AI PROMPT HISTORY
+## AI Prompt History
 
 The Sandbox page was created solely with LLMs like Claude. The following prompts were used to create this page: 
 
@@ -68,7 +82,7 @@ The Sandbox page was created solely with LLMs like Claude. The following prompts
 - For the pop ups, I want to have the image displayed on the left side and have a heading and paragraph of text on the right side. The pop up should take up 70% of the width and height of the screen. The x button should be in the top right corner of the popup.
 
 
-## REFERENCES
+## References
 
 The following videos helped me implement this website:
 
