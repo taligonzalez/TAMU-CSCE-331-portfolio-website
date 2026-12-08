@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > - [ ] BUG 1:
 >   - Qualifications Page- Z-index issue with Tab Section and Nav Bar
->       - Shows locally but not in people.tamu.edu     
+>       - Fixed locally but changes not reflected in people.tamu.edu     
 
 ## Description
 Portfolio website for Project 1 of CSCE 331
