@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Natalie Gonzalez</title>
+    <link rel="stylesheet" href="sandbox.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <nav>
+        <div class="leftNav">
+             <a href="./index.html" class="logo navlink">Home</a>
+
+        </div>
+        <div class="rightNav">
+            <button class="navToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <div class="navLinks">
+                <a href="./portfolio.html" class="navlink">Portfolio</a>
+                <a href="./qualifications.html" class="navlink">Qualifications</a>
+                <a href="./activities.html" class="navlink">Activities</a>
+                <a href="./sandbox.html" class="navlink">Blog</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="blog">
+        <h1>Blog</h1>
+
+        <!-- ===== Blog post 1 ===== -->
+        <div class="blogFrame">
+            <div class="postTitle">Webtoons</div>
+
+            <div class="postDesc">I started reading Webtoons during COVID and I have curated quite a collection. Here are some of my favorite Webtoons that I'd recommended!</div>
+
+            <div class="carousel">
+                <button class="prevBtn" aria-label="Previous image">&#10094;</button>
+                <div class="slides">
+                    <div class="slideTrack">
+                        <div class="slide active"><img src="./assets/luff.jpg" alt="LUFF"></div>
+                        <div class="slide"><img src="./assets/senoritaCometa.jpg" alt="Senorita Cometa"></div>
+                        <div class="slide"><img src="./assets/osas.jpg" alt="Of Swamp & Sea"></div>
+                        <div class="slide"><img src="./assets/seed.jpg" alt="Seed"></div>
+                        <div class="slide"><img src="./assets/nss.jpg" alt="Not So Silent"></div>
+                        <div class="slide"><img src="./assets/jacksonsDiary.jpg" alt="Jackson's Diary"></div>
+                    </div>
+                </div>
+                <button class="nextBtn" aria-label="Next image">&#10095;</button>
+            </div>
+            <div class="dots">
+                <span class="active"></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div class="postLink">Check out my recommendations on <a target="_blank" href="https://www.webtoons.com/en/" class="link">Webtoon</a>!</div>
+        </div>
+
+        <!-- ===== Blog post 2 ===== -->
+        <div class="blogFrame">
+            <div class="postTitle">Musicals</div>
+
+            <div class="postDesc">I started listening to musicals in 8th grade after all of my friends convinced me to. These are some of my favorite musicals!</div>
+
+            <div class="carousel">
+                <button class="prevBtn" aria-label="Previous image">&#10094;</button>
+                <div class="slides">
+                    <div class="slideTrack">
+                        <div class="slide active"><img src="./assets/epic.jpg" alt="EPIC: The Musical"></div>
+                        <div class="slide"><img src="./assets/deh.jpg" alt="Dear Evan Hansen"></div>
+                        <div class="slide"><img src="./assets/bmc.jpg" alt="Be More Chill"></div>
+                        <div class="slide"><img src="./assets/beetlejuice.jpg" alt="Beetlejuice"></div>
+                        <div class="slide"><img src="./assets/heathers.png" alt="Heathers: The Musical"></div>
+                        <div class="slide"><img src="./assets/legallyBlonde.jpg" alt="Legally Blonde: The Musical"></div>
+                    </div>
+                </div>
+                <button class="nextBtn" aria-label="Next image">&#10095;</button>
+            </div>
+            <div class="dots">
+                <span class="active"></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+
+        <!-- ===== Blog post 3 ===== -->
+        <div class="blogFrame">
+            <div class="postTitle">Shows</div>
+
+            <div class="postDesc">I am a big fan of western animation, as they have served as my inspiration for my art style. Here are some of my favorite shows!</div>
+
+            <div class="carousel">
+                <button class="prevBtn" aria-label="Previous image">&#10094;</button>
+                <div class="slides">
+                    <div class="slideTrack">
+                        <div class="slide active"><img src="./assets/gravityFalls.jpg" alt="Gravity Falls"></div>
+                        <div class="slide"><img src="./assets/toh.jpg" alt="The Owl House"></div>
+                        <div class="slide"><img src="./assets/tadc.jpg" alt="The Amazing Digital Circus"></div>
+                        <div class="slide"><img src="./assets/amphibia.jpg" alt="Amphibia"></div>
+                        <div class="slide"><img src="./assets/okko.jpg" alt="OK KO Let's Be Heros"></div>
+                        <div class="slide"><img src="./assets/arcane.jpg" alt="Arcane"></div>
+                </div>
+                    </div>
+                <button class="nextBtn" aria-label="Next image">&#10095;</button>
+            </div>
+            <div class="dots">
+                <span class="active"></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+
+        <!-- ===== GenAI prompt box — shown once at the end of the feed ===== -->
+        <div class="promptBox">
+            <label>Prompt used to generate this recommendation:</label>
+            <textarea readonly>Generate a blog wireframe in HTML using the attached files as reference: index.html, style.css, wireframe.jpg
+
+Using the files attached, create a webpage with functional image sliders with left and right buttons on the sides - do not add placeholder or generated images- using Javascript in an external file. Do not use linear gradient divs and take out the "... repeat" in the html. Create 3 image slider sections and leave the prompt section unchanged.
+
+Add a sliding animation to the images when the left or right buttons are pressed.
+
+Make each image create a pop up window when the image is clicked. The popup will have an x on the top right corner to exit.
+
+For the pop ups, I want to have the image displayed on the left side and have a heading and paragraph of text on the right side. The pop up should take up 70% of the width and height of the screen. The x button should be in the top right corner of the popup.</textarea>
+        </div>
+    </div>
+
+    <footer>
+        <p> &copy; 2026 Natalie Gonzalez. All rights reserved.</p>
+    </footer>
+
+    <!-- ===== Image popup modal — shared by every slider on the page ===== -->
+    <div class="imgModal" id="imgModal">
+        <div class="imgModalContent">
+            <button class="imgModalClose" aria-label="Close image popup">&times;</button>
+            <div class="imgModalImageWrap">
+                <img src="" alt="Enlarged view" id="imgModalImage">
+            </div>
+            <div class="imgModalText">
+                <h2 id="imgModalHeading"></h2>
+                <p id="imgModalDesc"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="sandbox.js"></script>
+</body>
+</html>
+
+
+<!-- PROMPTS -->
+<!-- Generate a blog wireframe in HTML using the attached files as reference: index.html, wireframe.jpg, style.css -->
+<!--  -->

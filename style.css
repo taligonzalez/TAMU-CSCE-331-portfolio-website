@@ -1,0 +1,542 @@
+@import url('https://fonts.googleapis.com/css2?family=Momo+Trust+Display&display=swap');
+
+:root {
+  line-height: 1.5;
+  font-family: 'Momo Trust Display', sans-serif;
+  font-weight: 1000;
+  background-color: white;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --mainColor: #FE7850;
+  --secondaryColor: #FFC252;
+  --darkColor: #522E28;
+  --accentColor: #CEE82A;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  width: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 100%;
+  min-height: 100vh;
+  width: 100%;
+  color: var(--darkColor);
+}
+
+
+
+/* SCROLLBAR */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--accentColor);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accentColor);
+}
+
+::selection {
+  background: var(--accentColor);
+  color: var(--darkColor);
+}
+
+
+
+/* NAVBAR */
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1100;
+    height: 4rem;
+    background: white;
+    padding-top: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.leftNav {
+    height: 3rem;
+    display: flex;
+    margin-top: auto;
+    margin-bottom: auto;
+    max-height: 4rem;
+    gap: 2rem;
+}
+
+.logo {
+    gap: 2rem;
+    display: flex;
+    margin: auto 0;
+    max-height: 4rem;
+}
+
+.toggleBtn {
+    background: var(--accentColor);
+    border-radius: 30px;
+    padding: 10px;
+    font-weight: 1000;
+    font-family: 'Momo Trust Display', sans-serif;
+    border: none;
+    color: var(--darkColor);
+    line-height: 1.5;
+    font-size: 1rem;
+    transition: transform 0.8s cubic-bezier(0.19, 1, 0.22, 1);
+    height: 3rem;
+    width: 100%;
+}
+
+.toggleBtn:hover {
+    transform: scale(1.1);
+}
+
+.toggleBtn::before {
+    content: '';
+    position: absolute;
+    z-index: 1;
+}
+
+.rightNav {
+    gap: 2rem;
+    display: flex;
+    margin: auto 0;
+    max-height: 4rem;
+}
+
+.navlink {
+    text-decoration: none;
+    color: var(--darkColor);
+    transition: all 0.3 ease;
+    position: relative;
+    cursor: pointer;
+}
+
+.navlink::after {
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 4px;
+    background: var(--accentColor);
+    transition: width 0.3s ease;
+}
+
+.navlink:hover {
+    color: var(--darkColor);
+}
+
+.navlink:hover::after {
+    width: 100%;
+}
+
+.navLinks {
+    gap: 2rem;
+    display: flex;
+}
+
+.navToggle {
+    display: none;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.bar {
+    display: block;
+    width: 35px;
+    height: 7px;
+    border-radius: 30px;
+    margin: 5px;
+    transition: all 0.3 ease-in-out;
+    background: var(--accentColor);
+}
+
+@media (max-width: 710px) {
+    nav {
+        z-index: 1000;
+        backdrop-filter: none;
+    }
+
+    .rightNav .navLinks {
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.7rem;
+        position: absolute;
+        height: 100vh;
+        width: 15rem;
+        top: 0;
+        right: 0;
+        padding: 5rem 1.5rem;
+        box-shadow: 0 10px 10px rgba(0, 0, 0, 0.5);
+        backdrop-filter: blur(7px);
+    }
+
+    .navToggle {
+        display: block;
+        z-index: 1001;
+    }
+
+    .rightNav .navLinks.active {
+        display: flex;
+    }
+
+    .navToggle.active .bar:nth-child(2){
+        opacity: 0;
+    }
+
+    .navToggle.active .bar:nth-child(1){
+        transform: translateY(12px) rotate(45deg);
+    }
+
+    .navToggle.active .bar:nth-child(3){
+        transform: translateY(-12px) rotate(-45deg);
+    }
+}
+
+
+/* FOOTER */
+footer {
+    background: white;
+    color: var(--darkColor);
+    height: 5rem;
+    display: flex;
+    justify-content: center;
+}
+
+footer p {
+    margin: auto;
+}
+
+
+
+/* LANDING PAGE */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    max-height: 100vh;
+}
+
+.landing {
+    background: linear-gradient(180deg, var(--mainColor), var(--secondaryColor));
+    text-align: center;
+    max-width: 650px;
+    height: 80%;
+    padding: 30px;
+    border-radius: 30px;
+    color: white;
+}
+
+h1 {
+    font-size: 3rem;
+}
+
+.landing p {
+    font-size: 1.1rem;
+    padding-bottom: 5px;
+}
+
+.chibiMe {
+    height: 7rem;
+    margin: 5px;
+}
+
+.mangoHeader {
+    height: 6rem;
+}
+
+@media(max-width: 695px) {
+    .hero {
+        max-height: 120vh;
+    }
+    
+    .landing {
+        max-width: 350px;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    .landing p {
+        font-size: 0.9rem;
+    }
+
+    .mangoHeader {
+        height: 3rem;
+    }
+}
+
+
+
+
+/* PORTFOLIO */
+.portfolio {
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    flex-direction: column;
+    align-items: center;
+    max-width: 70%;
+    min-height: 100vh;
+    height: 100%;
+}
+
+.portfolio h1 {
+    font-size: 3.5rem;
+    padding: 50px;
+    height: 10rem;
+}
+
+.folioBox {
+    width: 70%;
+    height: 50rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.folioBox h2 {
+    font-size: 2rem;
+    padding-bottom: 2rem;
+    text-align: center;
+}
+
+.folioBox p {
+    text-align: center;
+    padding: 1.2rem;
+    font-size: 1rem;
+} 
+
+.folioBox iframe {
+    border: none;
+}
+
+.spanTags {
+    height: 5rem;
+    padding-top: 2rem;
+}
+
+.folioBox span {
+    background: linear-gradient(180deg, var(--mainColor), var(--secondaryColor));
+    padding: 0.7rem;
+    border-radius: 20px;
+    color: white;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.folioBox iframe {
+    width: 35rem;
+    height: 30rem;
+    padding: 10px;
+    border: 10px var(--accentColor) solid;
+}
+
+.folioBox img {
+    width: 40%;
+    align-items: center;
+}
+
+.project {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.link {
+    text-decoration: none;
+    color: var(--darkColor);
+    transition: all 0.3 ease;
+    position: relative;
+    cursor: pointer;
+    z-index: 0;
+}
+
+.link::after {
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--accentColor);
+    transition: width 0.3s ease;
+}
+
+.link:hover {
+    color: var(--darkColor);
+}
+
+.link:hover::after {
+    width: 100%;
+}
+
+/* @media(max-width: 1099px) {
+    .folioBox {
+        height: 50rem;
+    }
+
+    .folioBox span {
+        display: none;
+    }
+
+    .upcomingProj {
+        height: 30rem;
+    }
+} */
+
+
+/* QUALIFICATIONS */
+
+.qualbox {
+    height: 30rem;
+}
+
+.tabSection {
+    background: linear-gradient(180deg, var(--mainColor), var(--secondaryColor));
+    border-radius: 30px;
+    width: 100%;
+    height: 20rem;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tabSection nav {
+    position: relative;
+    width: 100%;
+    height: 3rem;
+    background: transparent;
+    z-index: 1;
+}
+
+.tabSection nav label {
+    display: block;
+    height: 100%;
+    text-align: center;
+    cursor: pointer;
+    position: relative;
+    z-index: 1;
+    color: white;
+    font-size: 1.5rem;
+}
+
+#webdev:checked ~ nav label.webdev,
+#appdev:checked ~ nav label.appdev,
+#gamedev:checked ~ nav label.gamedev,
+#techwriting:checked ~ nav label.techwriting {
+    color: var(--accentColor);
+}
+
+input[type="radio"] {
+    display: none;
+}
+
+section .content {
+    display: none;
+}
+
+#webdev:checked ~ section .webContent,
+#appdev:checked ~ section .appContent,
+#gamedev:checked ~ section .gameContent,
+#techwriting:checked ~ section .writingContent {
+  display: block;
+}
+
+section {
+    color: white;
+}
+
+#prog:checked ~ nav label.prog,
+#techWrite:checked ~ nav label.techWrite,
+#interEng:checked ~ nav label.interEng{
+    color: var(--accentColor);
+}
+
+#prog:checked ~ section .progContent,
+#techWrite:checked ~ section .techwriteContent,
+#interEng:checked ~ section .interEngContent {
+  display: block;
+}
+
+.skillsTabs {
+    height: 17rem;
+}
+
+.skillsTabs nav {
+    height: 4rem;
+}
+
+.skillsTabs .content {
+    padding-top: 10px;
+}
+
+
+
+/* ACTIVITIES */
+
+.activities {
+    height: 75rem;
+}
+
+.gallery {
+    max-width: 900px;
+    height: 50rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.gallery img {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: transform 0.8s cubic-bezier(0.19, 1, 0.22, 1);
+    border-radius: 30px;
+    border: 10px var(--accentColor) solid;
+}
+
+.gallery img:hover {
+    transform: scale(1.1);
+}
+
+.gallery img::before {
+    content: '';
+    position: absolute;
+    z-index: 1;
+}
+
+.volunteering {
+    height: 25rem;
+}

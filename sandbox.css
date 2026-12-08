@@ -1,0 +1,582 @@
+@import url('https://fonts.googleapis.com/css2?family=Momo+Trust+Display&display=swap');
+
+:root {
+  line-height: 1.5;
+  font-family: 'Momo Trust Display', sans-serif;
+  font-weight: 1000;
+  background-color: white;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --mainColor: #FE7850;
+  --secondaryColor: #FFC252;
+  --darkColor: #522E28;
+  --accentColor: #CEE82A;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  width: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 100%;
+  min-height: 100vh;
+  width: 100%;
+  color: var(--darkColor);
+}
+
+
+
+/* SCROLLBAR */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+::selection {
+  background: var(--accentColor);
+  color: var(--darkColor);
+}
+
+
+
+/* NAVBAR */
+nav {
+    position: sticky;
+    max-height: 4rem;
+    background: white;
+    padding-top: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.leftNav {
+    height: 3rem;
+    margin-top: auto;
+    margin-bottom: auto;
+    max-height: 4rem;
+}
+
+.rightNav {
+    gap: 2rem;
+    display: flex;
+    margin: auto 0;
+    max-height: 4rem;
+}
+
+.navlink {
+    text-decoration: none;
+    color: var(--darkColor);
+    transition: all 0.3 ease;
+    position: relative;
+    cursor: pointer;
+}
+
+.navlink::after {
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--accentColor);
+    transition: width 0.3s ease;
+}
+
+.navlink:hover {
+    color: var(--darkColor);
+}
+
+.navlink:hover::after {
+    width: 100%;
+}
+
+
+
+/* FOOTER */
+footer {
+    background: white;
+    color: var(--darkColor);
+    height: 5rem;
+    display: flex;
+    justify-content: center;
+}
+
+footer p {
+    margin: auto;
+}
+
+
+
+/* LANDING PAGE */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    max-height: 100vh;
+}
+
+.landing {
+    background: linear-gradient(180deg, var(--mainColor), var(--secondaryColor));
+    text-align: center;
+    max-width: 650px;
+    height: 80%;
+    padding: 30px;
+    border-radius: 30px;
+    color: white;
+}
+
+h1 {
+    font-size: 3rem;
+}
+
+.landing p {
+    font-size: 1.1rem;
+    padding-bottom: 5px;
+}
+
+.chibiMe {
+    height: 7rem;
+    margin: 5px;
+}
+
+
+/* PORTFOLIO */
+.portfolio {
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    flex-direction: column;
+    align-items: center;
+    max-width: 70%;
+    min-height: 100vh;
+    height: 100%;
+}
+
+.portfolio h1 {
+    font-size: 3.5rem;
+    padding: 20px;
+    height: 10rem;
+}
+
+.folioBox {
+    width: 70%;
+    height: 50rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.folioBox h2 {
+    font-size: 2rem;
+    padding-bottom: 2rem;
+}
+
+.folioBox p {
+    text-align: center;
+    padding: 1.2rem;
+    font-size: 1rem;
+} 
+
+.spanTags {
+    height: 5rem;
+    padding-top: 2rem;
+}
+
+.folioBox span {
+    background: linear-gradient(180deg, var(--mainColor), var(--secondaryColor));
+    padding: 0.7rem;
+    border-radius: 20px;
+    color: white;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.folioBox iframe {
+    width: 65%;
+    height: 30rem;
+    padding: 10px;
+}
+
+.folioBox img {
+    width: 65%;
+}
+
+.upcomingProj {
+    height: 40rem;
+}
+
+.link {
+    text-decoration: none;
+    color: var(--darkColor);
+    transition: all 0.3 ease;
+    position: relative;
+    cursor: pointer;
+}
+
+.link::after {
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--accentColor);
+    transition: width 0.3s ease;
+}
+
+.link:hover {
+    color: var(--darkColor);
+}
+
+.link:hover::after {
+    width: 100%;
+}
+
+
+/* QUALIFICATIONS */
+
+.qualbox {
+    height: 30rem;
+}
+
+.tabSection {
+    width: 100%;
+    height: 25rem;
+    background: linear-gradient(180deg, var(--mainColor), var(--secondaryColor));
+    border-radius: 30px;
+    padding: 30px;
+    color: white;
+} 
+
+.tabs{
+    --active: 0;
+    --tab-count: 4;
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    height: 3.5rem;
+    border-block-end: 5px solid var(--accentColor);
+}
+
+.tabs input {
+    display: none;
+}
+
+.tabs label {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: color 0.5s ease-in-out;
+    font-size: 1.2rem;
+}
+
+.tabs input:checked + label {
+    color: var(--darkColor);
+}
+
+.tabs::after {
+    pointer-events: none;
+    position: absolute;
+    content: "";
+    z-index: -1;
+    inset: 0 0 -5px;
+    width: calc((100%/var(--tab-count)) - 2px);
+    border-radius: 0.7rem 0.7rem 0 0;
+    border-block-end: none;
+    background-image: linear-gradient(white, transparent);
+    translate: calc(var(--active) * 100%);
+    transition: translate 0.5s ease-in-out;
+}
+
+.tabs:has(:checked:nth-of-type(1)) {
+    --active: 0;
+}
+
+.tabs:has(:checked:nth-of-type(2)) {
+    --active: 1;
+}
+
+.tabs:has(:checked:nth-of-type(3)) {
+    --active: 2;
+}
+
+.tabContents {
+
+}
+
+
+/* GENAI BLOG */
+
+.blog {
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    flex-direction: column;
+    align-items: center;
+    max-width: 70%;
+    min-height: 100vh;
+    height: 100%;
+    text-align: center;
+}
+
+.blog h1 {
+    font-size: 2.75rem;
+    padding: 30px 20px;
+    text-align: center;
+    line-height: 1.3;
+}
+
+.blogFrame {
+    width: 100%;
+    max-width: 650px;
+    border: 10px solid var(--accentColor);
+    border-radius: 30px;
+    padding: 30px;
+    margin-bottom: 3rem;
+}
+
+.postTitle,
+.postDesc {
+    border-radius: 15px;
+    color: var(--darkColor);
+    margin-bottom: 1rem;
+}
+
+.postTitle {
+    font-size: 2rem;
+    text-align: center;
+    padding-top: 1rem;
+}
+
+.postDesc {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.carousel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.7rem;
+    margin-bottom: 1rem;
+}
+
+.carousel button {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: var(--mainColor);
+    cursor: pointer;
+    line-height: 1;
+    padding: 0 5px;
+    flex-shrink: 0;
+}
+
+.carousel button:hover {
+    color: var(--darkColor);
+}
+
+.carousel .slides {
+    position: relative;
+    width: 14rem;
+    height: 14rem;
+    overflow: hidden;
+    border-radius: 30px;
+    border: 10px solid var(--mainColor);
+}
+
+.carousel .slideTrack {
+    display: flex;
+    height: 100%;
+    transition: transform 0.45s ease-in-out;
+}
+
+.carousel .slide {
+    flex: 0 0 100%;
+    width: 100%;
+    height: 100%;
+}
+
+.carousel .slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    cursor: pointer;
+}
+
+
+/* IMAGE POPUP MODAL */
+.imgModal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.85);
+    z-index: 1000;
+    align-items: center;
+    justify-content: center;
+}
+
+.imgModal.open {
+    display: flex;
+}
+
+.imgModalContent {
+    position: relative;
+    width: 70vw;
+    height: 70vh;
+    background: linear-gradient(180deg, var(--mainColor), var(--secondaryColor));
+    border-radius: 20px;
+    display: flex;
+    flex-direction: row;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.imgModalImageWrap {
+    flex: 1 1 50%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.imgModalImageWrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.imgModalText {
+    flex: 1 1 50%;
+    height: 100%;
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+    overflow-y: auto;
+}
+
+.imgModalText h2 {
+    font-size: 2rem;
+    color: white;
+}
+
+.imgModalText p {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: white;
+}
+
+.imgModalClose {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 2.2rem;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0.3rem;
+    z-index: 10;
+}
+
+.imgModalClose:hover {
+    color: var(--accentColor);
+}
+
+.dots {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    margin-bottom: 1rem;
+}
+
+.dots span {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--secondaryColor);
+    display: inline-block;
+}
+
+.dots span.active {
+    background: var(--mainColor);
+}
+
+.postLink {
+    background: linear-gradient(180deg, var(--mainColor), var(--secondaryColor));
+    border-radius: 15px;
+    color: white;
+    padding: 1rem;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.postLink a {
+    color: white;
+    font-weight: 1000;
+}
+
+.promptBox {
+    width: 100%;
+    max-width: 650px;
+    border: 10px dashed var(--mainColor);
+    border-radius: 20px;
+    padding: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.promptBox label {
+    display: block;
+    font-size: 0.9rem;
+    color: var(--mainColor);
+    margin-bottom: 0.6rem;
+}
+
+.promptBox textarea {
+    width: 100%;
+    min-height: 4.5rem;
+    border: none;
+    background: #fdf1e7;
+    border-radius: 12px;
+    padding: 0.8rem;
+    font-family: inherit;
+    font-weight: 400;
+    font-size: 0.95rem;
+    color: var(--darkColor);
+    resize: vertical;
+}

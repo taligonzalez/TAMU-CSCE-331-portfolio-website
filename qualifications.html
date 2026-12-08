@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Natalie Gonzalez</title>
+    <link id="mainStyle" rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+        <nav>
+            <div class="leftNav">
+                <a href="./index.html" class="logo navlink">Home</a>
+                <button type="button" class="toggleBtn" onclick="toggleStyleSheet()">
+                        Toggle Style
+                </button>
+
+            </div>
+            <div class="rightNav">
+                <button class="navToggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+                <div class="navLinks">
+                    <a href="./portfolio.html" class="navlink">Portfolio</a>
+                    <a href="./qualifications.html" class="navlink">Qualifications</a>
+                    <a href="./activities.html" class="navlink">Activities</a>
+                    <a href="./sandbox.html" class="navlink">Blog</a>
+                </div>
+            </div>
+        </nav>
+        
+         <div class="portfolio">
+            <h1>Qualifications</h1>
+            <div class="folioBox">
+                <div class="project">
+                    <h2>Resume</h2>
+                    <iframe src="https://drive.google.com/file/d/1-TCoy_sVIgwKnPnNlN3T1d5q9X8o3W2k/preview" class="resume"></iframe>
+                </div>
+                <p>Throughout my time at Texas A&M, I have maintained a high GPA, mentored incoming first-generation engineering students with precalculus and Python, taught classes in C as a teaching assistant, earned a certificate in International Engineering, and more. Check out my resume in the preview above.</p>
+            </div>
+
+            <div class="folioBox qualbox">
+                <div>
+                    
+                </div>
+                <h2>Technical Skills</h2>
+                <div class="tabSection skillsTabs">
+                    <input type="radio" name="slider1" checked id="prog">
+                    <input type="radio" name="slider1" id="techWrite">
+                    <input type="radio" name="slider1" id="interEng">
+                    <nav>
+                        <label for="prog" class="prog">Programming Languages</label>
+                        <label for="techWrite" class="techWrite">Technical Writing</label>
+                        <label for="interEng" class="interEng">International Engineering</label>
+                    </nav>
+                    <section>
+                        <div class="content progContent">
+                            <p>I have experience in C++, Python, JavaScript, HTML, CSS, C, and Java. It’s easy for me to pick up languages, and I can learn in short periods of time.</p>
+                        </div>
+                        <div class="content techwriteContent">
+                            <p>I have experience in Markdown, LaTeX, Google Suite, and Microsoft 365. I earned a certificate, Microsoft Office Specialist: Associate, through Texas A&M’s Mays Sales Essentials program.</p>
+                        </div>
+                        <div class="content interEngContent">
+                            <p>For my high-impact experience, I earned a certificate in International Engineering. For this certification, I took computer science and engineering classes in France and Mexico, completed a language component with AP Spanish credits, and took a cultural discourse class. I am fluent in English and Spanish on a professional and conversational level.</p>
+                        </div>
+                    </section>
+                </div>
+            </div>
+
+            <div class="folioBox qualbox">
+                <h2>Technical Areas of Interest</h2>
+                <div class="tabSection">
+                    <input type="radio" name="slider" checked id="webdev">
+                    <input type="radio" name="slider" id="appdev">
+                    <input type="radio" name="slider" id="gamedev">
+                    <input type="radio" name="slider" id="techwriting">
+                    <nav>
+                        <label for="webdev" class="webdev">Web Dev</label>
+                        <label for="appdev" class="appdev">App Dev</label>
+                        <label for="gamedev" class="gamedev">Game Dev</label>
+                        <label for="techwriting" class="techwriting">Technical Writing</label>
+                    </nav>
+                    <section>
+                        <div class="content webContent">
+                            <p>Web development is my main technical interest because I enjoy the creative liberties that come with designing and developing websites. As seen in my portfolio page, I created a portfolio website for my programming and art projects, and I loved it. I spent time planning out the site’s aesthetics, like the watermelon color scheme, and designed all of the art assets. I spent a lot of time trying to make the website as responsive as possible, making sure the site looked good on all types of devices. In the end, I made a site that felt like it truly represented me! This is the area I have the most experience in, and I hope to pursue a career in web development.
+</p>
+                        </div>
+                        <div class="content appContent">
+                            <p>The main reason why I enjoy computer science is its versatility, which I believe app development illustrates best. Computer science extends itself across multiple fields, and apps are interconnected with these fields. Apps can help connect friends and family, provide entertainment, monitor our health, and more. The options for app development are endless and a massive audience ready for something new.</p>
+                        </div>
+                        <div class="content gameContent">
+                            <p>Game development is an amazing creative outlet that combines my love of programming, art, and storytelling. Growing up, I had a Nintendo Wii and a DSi. I played several games, both mainstream and niche, with my little brothers and still do to this day. These consoles made me love gaming because I was able to enjoy an amazing experience with the people I love. I enjoy game development because I want to bring that experience to others. I love creating complex narratives with compelling characters, and game development serves as my way to present it to the world.
+</p>
+                        </div>
+                        <div class="content writingContent">
+                            <p>Throughout my time in college, I realized that all my professional experiences have been related to mentoring and teaching. As a peer mentor for Texas A&M’s engineering programs, I taught incoming freshman precalculus and Python, and as a teaching assistant, I taught C to non-CS students. The part that I enjoy the most from these roles is taking technical concepts and breaking them down into things that anyone could understand. Technical writing uses my passion for writing to break down technical software concepts into documents that are accessible and easy to understand.
+</p>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+        <footer>
+            <p> &copy; 2026 Natalie Gonzalez. All rights reserved.</p>
+        </footer>
+</body>
+</html>
