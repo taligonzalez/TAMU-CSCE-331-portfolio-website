@@ -38,9 +38,6 @@ The following links were incorporated into my website:
 - TAMU GitHub: https://github.com/taligo-56
     - Located in my Portfolio page
     - This stores my school project repositories such as this one
-- VGen: https://vgen.co/hello_tali_go
-    - Located in my Activities page
-    - This website is my art commission platform. It displays my digital art portfolio and commission prices
 - Webtoon: https://www.webtoons.com/en/
     - Located in my Sandbox page
     - This links to the Webtoon site where all of my favorite comics are
