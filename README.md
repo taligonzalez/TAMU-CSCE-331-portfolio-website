@@ -1,9 +1,4 @@
-# TAMU-CSCE-331 Foundations of Software Engineering Project 1 Portfolio Website
-
-> [!IMPORTANT]
-> - [ ] BUG 1:
->   - Qualifications Page- Z-index issue with Tab Section and Nav Bar
->       - Fixed locally but changes not reflected in people.tamu.edu     
+# TAMU-CSCE-331 Foundations of Software Engineering Project 1 Portfolio Website  
 
 ## Description
 Portfolio website for Project 1 of CSCE 331
